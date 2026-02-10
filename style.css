@@ -1,0 +1,35 @@
+
+body {
+   
+    color: rgb(247, 251, 251);
+    font-family: Arial, sans-serif;
+    .telephone {
+        font-size: 48px;       /* Taille du texte */
+        font-weight: bold;     /* Gras */
+        text-align: center;    /* Centré horizontalement */
+        border: 3px solid rgb(202, 228, 227); /* Bordure autour */
+        padding: 20px;         /* Espace intérieur */
+        width: fit-content;    /* Largeur adaptée au contenu */
+        margin: 50px auto;     /* Centré sur la page */
+        border-radius: 10px;   /* Coins arrondis */
+        
+    }
+    
+}
+footer{
+    margin-top: 40px;
+    padding-top: 440px;
+}
+
+
+}
+
+.ex{
+
+}
+.in{
+
+}
+.ca{
+
+}
